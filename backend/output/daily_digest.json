@@ -1,126 +1,126 @@
 {
-  "date": "2026-11-27",
-  "market_context_summary": "IHSG melesat 1,84% ke level 5.338,46 dipicu penguatan rupiah ke Rp18.285/USD dan berita aksesi RI ke CPTPP. Sektor komoditas batu bara dan energi terdorong sentimen positif dari rilis besarnya nilai cadangan batu bara nasional.",
+  "date": "2026-12-02",
+  "market_context_summary": "IHSG ditutup melemah 0,76% ke level 5.434,58 akibat tekanan jual di pasar reguler. Di tengah ketidakpastian geopolitik Timur Tengah dan penguatan kebijakan energi nasional, saham-saham sektor energi dan komoditas menunjukkan daya tahan dan momentum pergerakan positif.",
   "profiles": {
     "day_trade": [
       {
-        "ticker": "BRPT",
+        "ticker": "MEDC",
         "action": "BUY",
-        "entry_range": "770 - 790",
-        "target": "840",
-        "stop_loss": "713",
+        "entry_range": "1280 - 1300",
+        "target": "1360",
+        "stop_loss": "1235",
+        "risk_level": "sedang",
+        "reason": "Melonjak +4.02% dengan volume 1.46x di atas rata-rata 20 hari dan berada kokoh di atas SMA20.",
+        "catalyst": "Panasnya tensi geopolitik Timur Tengah yang berpotensi mendorong harga minyak mentah.",
+        "price_at_fetch": 1295.0
+      },
+      {
+        "ticker": "PTBA",
+        "action": "BUY",
+        "entry_range": "3120 - 3160",
+        "target": "3280",
+        "stop_loss": "3040",
+        "risk_level": "sedang",
+        "reason": "Rebound harian +1.94% ditopang kenaikan volume signifikan 1.77x rata-rata harian.",
+        "catalyst": "Rotasi modal ke saham sektor energi komoditas.",
+        "price_at_fetch": 3150.0
+      },
+      {
+        "ticker": "PGEO",
+        "action": "BUY",
+        "entry_range": "885 - 900",
+        "target": "930",
+        "stop_loss": "860",
         "risk_level": "tinggi",
-        "reason": "Lonjakan volume transaksi hingga 2,24x dari rata-rata 20 hari dengan penguatan +8,22% menandakan tekanan beli harian sangat kuat.",
-        "catalyst": "Spike volume signifikan dan dorongan rebound IHSG.",
-        "price_at_fetch": 790.0
+        "reason": "Rebound +2.87% dari area oversold disertai lonjakan volume 1.93x rata-rata 20 hari.",
+        "catalyst": "Sentimen transisi energi hijau dan kemitraan keberlanjutan ESG.",
+        "price_at_fetch": 895.0
       },
       {
         "ticker": "DEWA",
         "action": "BUY",
-        "entry_range": "256 - 262",
-        "target": "280",
-        "stop_loss": "243",
+        "entry_range": "264 - 268",
+        "target": "284",
+        "stop_loss": "245",
         "risk_level": "tinggi",
-        "reason": "Menjadi top gainer (+11,02%) didukung lonjakan volume 1,42x avg20 dan tren yang kokoh di atas SMA20.",
-        "catalyst": "Breakout momentum harian dan sentimen positif sektor energi.",
-        "price_at_fetch": 262.0
-      },
-      {
-        "ticker": "BUMI",
-        "action": "BUY",
-        "entry_range": "138 - 141",
-        "target": "150",
-        "stop_loss": "132",
-        "risk_level": "sedang",
-        "reason": "Penguatan 1d +7,63% dengan volume 1,49x avg20, RSI di level 69,8 mengonfirmasi momentum eksplosif harian.",
-        "catalyst": "Berita nilai cadangan batu bara RI mendongkrak minat beli pasar.",
-        "price_at_fetch": 141.0
-      },
-      {
-        "ticker": "TPIA",
-        "action": "BUY",
-        "entry_range": "1280 - 1305",
-        "target": "1400",
-        "stop_loss": "1206",
-        "risk_level": "tinggi",
-        "reason": "Naik +10,13% dan kembali bergerak di atas garis SMA20 dengan volume di atas rata-rata harian.",
-        "catalyst": "Rebound teknikal yang kuat menyertai lonjakan indeks.",
-        "price_at_fetch": 1305.0
+        "reason": "Konsolidasi sehat setelah kenaikan pekan ini (+14.53%), harga masih terjaga di atas SMA20.",
+        "catalyst": "Momentum perdagangan saham jasa pertambangan.",
+        "price_at_fetch": 268.0
       }
     ],
     "swing_trade": [
       {
-        "ticker": "DEWA",
-        "action": "BUY",
-        "entry_range": "250 - 262",
-        "target": "300",
-        "stop_loss": "224",
-        "risk_level": "sedang",
-        "reason": "Tren menengah sangat solid (+22,43% dalam 20 hari), harga bertahan nyaman di atas SMA5 dan SMA20.",
-        "catalyst": "Sentimen sektor tambang/batu bara dan penguatan makroekonomi.",
-        "price_at_fetch": 262.0
-      },
-      {
-        "ticker": "INTP",
-        "action": "BUY",
-        "entry_range": "6150 - 6300",
-        "target": "6750",
-        "stop_loss": "5950",
-        "risk_level": "sedang",
-        "reason": "Uptrend kokoh di atas SMA20 (+13,0% 20 hari) didukung lonjakan volume 1,76x avg20.",
-        "catalyst": "Peningkatan percepatan pembangunan daerah dan infrastruktur.",
-        "price_at_fetch": 6300.0
-      },
-      {
-        "ticker": "BUMI",
-        "action": "BUY",
-        "entry_range": "135 - 141",
-        "target": "162",
-        "stop_loss": "123",
-        "risk_level": "tinggi",
-        "reason": "Kenaikan 20 hari sebesar +18,49%, teknikal berada di atas SMA20 (124,8) membentuk pola higher high.",
-        "catalyst": "Sentimen melimpahnya potensi nilai cadangan batu bara nasional.",
-        "price_at_fetch": 141.0
-      },
-      {
-        "ticker": "ARTO",
-        "action": "BUY",
-        "entry_range": "530 - 550",
-        "target": "610",
-        "stop_loss": "475",
-        "risk_level": "sedang",
-        "reason": "Kenaikan 5 hari +10% membawa harga berhasil crossover ke atas SMA20 (523,0) dengan RSI terukur di 57,4.",
-        "catalyst": "Sentimen positif perkembangan ekosistem perbankan digital dan investasi.",
-        "price_at_fetch": 550.0
-      },
-      {
         "ticker": "MEDC",
         "action": "BUY",
-        "entry_range": "1230 - 1265",
-        "target": "1380",
-        "stop_loss": "1165",
+        "entry_range": "1270 - 1295",
+        "target": "1420",
+        "stop_loss": "1195",
         "risk_level": "sedang",
-        "reason": "Rebound mingguan +9,52% berhasil menembus SMA20 dengan RSI 63,1 mengindikasikan fase awal reversal naik.",
-        "catalyst": "Penguatan sektor energi serta berita aksesi perdagangan bebas CPTPP.",
-        "price_at_fetch": 1265.0
+        "reason": "Struktur tren naik jangka menengah sangat solid (naik +9.28% dalam 5 hari) dan berada di atas SMA20.",
+        "catalyst": "Kombinasi sentimen geopolitik minyak global dan dorongan ketahanan energi nasional.",
+        "price_at_fetch": 1295.0
+      },
+      {
+        "ticker": "PTBA",
+        "action": "BUY",
+        "entry_range": "3100 - 3150",
+        "target": "3380",
+        "stop_loss": "2970",
+        "risk_level": "sedang",
+        "reason": "Uptrend terkonfirmasi di atas SMA20 dan SMA5 dengan penguatan 20 hari sebesar +4.30%.",
+        "catalyst": "Sentimen pemanfaatan batu bara nasional dan efisiensi energi.",
+        "price_at_fetch": 3150.0
+      },
+      {
+        "ticker": "SRTG",
+        "action": "BUY",
+        "entry_range": "1710 - 1740",
+        "target": "1860",
+        "stop_loss": "1640",
+        "risk_level": "sedang",
+        "reason": "Pullback terbatas setelah tren naik 20 hari (+10.13%), volume transaksi tetap tinggi (1.74x).",
+        "catalyst": "Rotasi aset ke investasi berportofolio energi dan komoditas.",
+        "price_at_fetch": 1740.0
+      },
+      {
+        "ticker": "BBTN",
+        "action": "BUY",
+        "entry_range": "995 - 1015",
+        "target": "1100",
+        "stop_loss": "945",
+        "risk_level": "sedang",
+        "reason": "Koreksi ke area SMA20 menyediakan titik entri swing yang ideal setelah rally 20 hari (+19.41%).",
+        "catalyst": "Dukungan pembiayaan program perumahan nasional.",
+        "price_at_fetch": 1015.0
+      },
+      {
+        "ticker": "DEWA",
+        "action": "BUY",
+        "entry_range": "260 - 268",
+        "target": "300",
+        "stop_loss": "230",
+        "risk_level": "tinggi",
+        "reason": "Tren 20 hari sangat kuat (+21.82%) dengan posisi harga konsisten di atas pergerakan rata-rata SMA20.",
+        "catalyst": "Sentimen positif sektor jasa dan pendukung pertambangan.",
+        "price_at_fetch": 268.0
       }
     ]
   },
   "top_pick_of_the_day": {
-    "ticker": "DEWA",
-    "profile": "swing_trade",
-    "reason": "Memiliki struktur teknikal paling konsisten (trend di atas SMA20, gain 20 hari +22,43%), disokong kenaikan volume 1,42x dan katalis positif dari sektor energi/batu bara.",
-    "price_at_fetch": 262.0
+    "ticker": "MEDC",
+    "profile": "day_trade",
+    "reason": "MEDC menunjukkan konfirmasi teknikal terkuat hari ini (+4.02%, volume 1.46x) didukung langsung oleh dorongan katalis geopolitik minyak dunia.",
+    "price_at_fetch": 1295.0
   },
   "disclaimer": "Ini adalah hasil analisis otomatis berbasis AI, BUKAN nasihat investasi resmi. Selalu lakukan riset mandiri (DYOR) dan pertimbangkan risiko sebelum bertransaksi. Saham berisiko tinggi bisa menyebabkan kerugian besar, termasuk kehilangan modal.",
   "market_index": {
-    "value": 5338.5,
-    "change_pct": 1.84
+    "value": 5476.2,
+    "change_pct": 1.52
   },
   "all_prices": [
     {
       "ticker": "BBCA",
-      "last_close": 6000.0
+      "last_close": 6175.0
     },
     {
       "ticker": "BBRI",
@@ -128,19 +128,19 @@
     },
     {
       "ticker": "BMRI",
-      "last_close": 4020.0
+      "last_close": 4040.0
     },
     {
       "ticker": "BBNI",
-      "last_close": 3610.0
+      "last_close": 3650.0
     },
     {
       "ticker": "TLKM",
-      "last_close": 2040.0
+      "last_close": 2070.0
     },
     {
       "ticker": "ASII",
-      "last_close": 5750.0
+      "last_close": 5775.0
     },
     {
       "ticker": "UNVR",
@@ -148,43 +148,43 @@
     },
     {
       "ticker": "ICBP",
-      "last_close": 7100.0
-    },
-    {
-      "ticker": "INDF",
       "last_close": 7200.0
     },
     {
+      "ticker": "INDF",
+      "last_close": 7375.0
+    },
+    {
       "ticker": "KLBF",
-      "last_close": 820.0
+      "last_close": 795.0
     },
     {
       "ticker": "ADRO",
-      "last_close": 2430.0
+      "last_close": 2600.0
     },
     {
       "ticker": "PTBA",
-      "last_close": 3000.0
+      "last_close": 3150.0
     },
     {
       "ticker": "ITMG",
-      "last_close": 24900.0
+      "last_close": 25000.0
     },
     {
       "ticker": "ANTM",
-      "last_close": 2720.0
+      "last_close": 2740.0
     },
     {
       "ticker": "INCO",
-      "last_close": 3500.0
+      "last_close": 3820.0
     },
     {
       "ticker": "MDKA",
-      "last_close": 1860.0
+      "last_close": 2030.0
     },
     {
       "ticker": "TINS",
-      "last_close": 3000.0
+      "last_close": 3180.0
     },
     {
       "ticker": "GOTO",
@@ -192,131 +192,131 @@
     },
     {
       "ticker": "BUKA",
-      "last_close": 118.0
+      "last_close": 113.0
     },
     {
       "ticker": "EMTK",
-      "last_close": 268.0
+      "last_close": 290.0
     },
     {
       "ticker": "BRPT",
-      "last_close": 790.0
+      "last_close": 745.0
     },
     {
       "ticker": "TPIA",
-      "last_close": 1305.0
+      "last_close": 1380.0
     },
     {
       "ticker": "AVIA",
-      "last_close": 340.0
+      "last_close": 334.0
     },
     {
       "ticker": "AMRT",
-      "last_close": 1045.0
+      "last_close": 1060.0
     },
     {
       "ticker": "MAPI",
-      "last_close": 1035.0
+      "last_close": 1060.0
     },
     {
       "ticker": "CPIN",
-      "last_close": 2320.0
+      "last_close": 2390.0
     },
     {
       "ticker": "JPFA",
-      "last_close": 1450.0
+      "last_close": 1485.0
     },
     {
       "ticker": "SMGR",
-      "last_close": 1600.0
+      "last_close": 1560.0
     },
     {
       "ticker": "INTP",
-      "last_close": 6300.0
+      "last_close": 6225.0
     },
     {
       "ticker": "PGAS",
-      "last_close": 1540.0
+      "last_close": 1600.0
     },
     {
       "ticker": "MEDC",
-      "last_close": 1265.0
-    },
-    {
-      "ticker": "ELSA",
-      "last_close": 620.0
-    },
-    {
-      "ticker": "PGEO",
-      "last_close": 875.0
-    },
-    {
-      "ticker": "BRIS",
-      "last_close": 1195.0
-    },
-    {
-      "ticker": "ARTO",
-      "last_close": 550.0
-    },
-    {
-      "ticker": "BBTN",
-      "last_close": 1035.0
-    },
-    {
-      "ticker": "AKRA",
       "last_close": 1295.0
     },
     {
+      "ticker": "ELSA",
+      "last_close": 625.0
+    },
+    {
+      "ticker": "PGEO",
+      "last_close": 895.0
+    },
+    {
+      "ticker": "BRIS",
+      "last_close": 1185.0
+    },
+    {
+      "ticker": "ARTO",
+      "last_close": 580.0
+    },
+    {
+      "ticker": "BBTN",
+      "last_close": 1015.0
+    },
+    {
+      "ticker": "AKRA",
+      "last_close": 1255.0
+    },
+    {
       "ticker": "UNTR",
-      "last_close": 23800.0
+      "last_close": 24750.0
     },
     {
       "ticker": "HRUM",
-      "last_close": 675.0
+      "last_close": 685.0
     },
     {
       "ticker": "DEWA",
-      "last_close": 262.0
+      "last_close": 268.0
     },
     {
       "ticker": "BUMI",
-      "last_close": 141.0
+      "last_close": 147.0
     },
     {
       "ticker": "ACES",
-      "last_close": 358.0
+      "last_close": 364.0
     },
     {
       "ticker": "ERAA",
-      "last_close": 515.0
+      "last_close": 520.0
     },
     {
       "ticker": "SCMA",
-      "last_close": 135.0
+      "last_close": 146.0
     },
     {
       "ticker": "MNCN",
-      "last_close": 84.0
+      "last_close": 89.0
     },
     {
       "ticker": "CTRA",
-      "last_close": 476.0
+      "last_close": 466.0
     },
     {
       "ticker": "EXCL",
-      "last_close": 1735.0
+      "last_close": 1810.0
     },
     {
       "ticker": "ISAT",
-      "last_close": 1385.0
+      "last_close": 1470.0
     },
     {
       "ticker": "TOWR",
-      "last_close": 374.0
+      "last_close": 378.0
     },
     {
       "ticker": "MTEL",
-      "last_close": 262.0
+      "last_close": 266.0
     },
     {
       "ticker": "WIKA",
@@ -328,47 +328,47 @@
     },
     {
       "ticker": "MYOR",
-      "last_close": 1520.0
+      "last_close": 1510.0
     },
     {
       "ticker": "ULTJ",
-      "last_close": 2000.0
+      "last_close": 2010.0
     },
     {
       "ticker": "MIKA",
-      "last_close": 1490.0
+      "last_close": 1485.0
     },
     {
       "ticker": "HEAL",
-      "last_close": 486.0
+      "last_close": 482.0
     },
     {
       "ticker": "BFIN",
-      "last_close": 800.0
+      "last_close": 760.0
     },
     {
       "ticker": "LPPF",
-      "last_close": 1650.0
+      "last_close": 1665.0
     },
     {
       "ticker": "SRTG",
-      "last_close": 1720.0
+      "last_close": 1740.0
     },
     {
       "ticker": "RAJA",
-      "last_close": 436.0
+      "last_close": 488.0
     },
     {
       "ticker": "ESSA",
-      "last_close": 520.0
+      "last_close": 530.0
     },
     {
       "ticker": "KAEF",
-      "last_close": 348.0
+      "last_close": 356.0
     },
     {
       "ticker": "PANI",
-      "last_close": 3430.0
+      "last_close": 3400.0
     }
   ]
 }
