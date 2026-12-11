@@ -1,105 +1,72 @@
 {
-  "date": "2026-12-10",
-  "market_context_summary": "IHSG ditutup menguat 0,95% ke level 5.312,36 ditopang oleh percepatan reformasi transparansi bursa oleh OJK dan BEI serta prospek investasi UE-ASEAN. Meskipun demikian, pasar tetap mencermati potensi kenaikan suku bunga The Fed dan risiko geopolitik global. Kondisi ini memberikan ruang penguatan bagi saham-saham ber-momentum tinggi dan berfundamental solid.",
+  "date": "2026-12-11",
+  "market_context_summary": "Pelantikan Andi Amran Sulaiman sebagai Wakil Presiden memberikan kepastian politik yang diharapkan menarik arus investasi asing ke Indonesia. Presiden Prabowo menegaskan peningkatan pendapatan BUMN hingga 300% serta lonjakan komitmen investasi, memberikan sentimen positif bagi perbankan BUMN. Namun, penurunan produksi batu bara nasional sebesar 50 juta ton menjadi penekan bagi sektor komoditas.",
   "profiles": {
     "day_trade": [
       {
-        "ticker": "HEAL",
+        "ticker": "BMRI",
         "action": "BUY",
-        "entry_range": "490 - 500",
-        "target": "535",
-        "stop_loss": "474",
+        "entry_range": "Konfirmasi Breakout / Area Open Market",
+        "target": "Resistance Terdekat",
+        "stop_loss": "1.0x ATR14 dari harga Entry",
         "risk_level": "tinggi",
-        "reason": "Breakout kuat dengan lonjakan volume 6.91 kali lipat di atas rata-rata 20 hari serta penguatan +11,16% mendandakan dorongan pembeli yang sangat masif.",
-        "catalyst": "Volume surge signifikan dan breakout tren jangka pendek.",
-        "price_at_fetch": 498.0
+        "reason": "Volume perdagangan tinggi sebesar 1.32x dari rata-rata 20 hari mengindikasikan adanya lonjakan minat beli harian yang kuat.",
+        "catalyst": "Sentimen positif peningkatan pendapatan BUMN dan optimisme investasi pasca pelantikan Wapres.",
+        "price_at_fetch": NaN
       },
       {
-        "ticker": "PANI",
+        "ticker": "UNVR",
         "action": "BUY",
-        "entry_range": "2600 - 2650",
-        "target": "2850",
-        "stop_loss": "2460",
+        "entry_range": "Konfirmasi Breakout / Area Open Market",
+        "target": "Resistance Terdekat",
+        "stop_loss": "1.0x ATR14 dari harga Entry",
         "risk_level": "tinggi",
-        "reason": "Kondisi teknikal sangat oversold (RSI 20,6) disertai lonjakan volume 2,58x rata-rata, berpotensi mengalami technical rebound tajam.",
-        "catalyst": "Kondisi extreme oversold dan volume perdagangan tinggi.",
-        "price_at_fetch": 2650.0
+        "reason": "Terdapat lonjakan volume transaksi harian (1.32x rata-rata 20 hari) yang berpotensi memicu технический bounce singkat.",
+        "catalyst": "Spike volume transaksi harian di atas rata-rata.",
+        "price_at_fetch": NaN
       },
       {
-        "ticker": "DEWA",
+        "ticker": "BBRI",
         "action": "BUY",
-        "entry_range": "270 - 276",
-        "target": "294",
-        "stop_loss": "249",
+        "entry_range": "Konfirmasi Breakout / Area Open Market",
+        "target": "Resistance Terdekat",
+        "stop_loss": "1.0x ATR14 dari harga Entry",
         "risk_level": "sedang",
-        "reason": "Berada dalam tren naik konsisten di atas SMA20 dengan RSI di area bullish (69,0) dan volume di atas rata-rata.",
-        "catalyst": "Tren bullish jangka pendek serta akselerasi volume.",
-        "price_at_fetch": 274.0
-      },
-      {
-        "ticker": "BUMI",
-        "action": "BUY",
-        "entry_range": "142 - 145",
-        "target": "154",
-        "stop_loss": "133",
-        "risk_level": "tinggi",
-        "reason": "Saham bergerak di atas SMA20 dengan penguatan 20 hari sebesar +13.39% dan RSI 68.7 yang menunjukkan momentum positif.",
-        "catalyst": "Momentum kenaikan harga di atas pergerakan rata-rata 20 hari.",
-        "price_at_fetch": 144.0
+        "reason": "Volume transaksi berada di atas rata-rata 20 hari (1.09x) didukung akumulasi pada saham perbankan BUMN.",
+        "catalyst": "Harapan stabilitas sektor keuangan dan apresiasi kinerja BUMN oleh pemerintah.",
+        "price_at_fetch": NaN
       }
     ],
     "swing_trade": [
       {
-        "ticker": "BBCA",
+        "ticker": "BMRI",
         "action": "BUY",
-        "entry_range": "5950 - 6025",
-        "target": "6400",
-        "stop_loss": "5670",
+        "entry_range": "Area Konsolidasi / Konfirmasi Reversal SMA20",
+        "target": "Swing High Terdekat",
+        "stop_loss": "2.0x ATR14 dari harga Entry",
         "risk_level": "sedang",
-        "reason": "Tren naik solid di atas SMA20 (penguatan 20 hari +10.69%) yang didukung apresiasi IHSG dan arus masuk modal pasar modal.",
-        "catalyst": "Penguatan IHSG dan langkah reformasi pasar modal OJK-BEI.",
-        "price_at_fetch": 6025.0
+        "reason": "Mencatat volume relatif paling tinggi di sektor perbankan (1.32x avg20) dengan katalis fundamental BUMN yang solid.",
+        "catalyst": "Pernyataan Presiden terkait kinerja positif Danantara dan kenaikan signifikan pendapatan BUMN.",
+        "price_at_fetch": NaN
       },
       {
-        "ticker": "INDF",
+        "ticker": "BBNI",
         "action": "BUY",
-        "entry_range": "7500 - 7600",
-        "target": "8000",
-        "stop_loss": "7250",
+        "entry_range": "Area Konsolidasi / Konfirmasi Reversal SMA20",
+        "target": "Swing High Terdekat",
+        "stop_loss": "2.0x ATR14 dari harga Entry",
         "risk_level": "sedang",
-        "reason": "Pergerakan harga konsisten di atas SMA5 dan SMA20 dengan performa 20 hari menguat +9.75% menunjukkan tren swing bullish yang kuat.",
-        "catalyst": "Ketahanan sektor konsumer dan tren harga positif jangka menengah.",
-        "price_at_fetch": 7600.0
-      },
-      {
-        "ticker": "INCO",
-        "action": "BUY",
-        "entry_range": "3580 - 3620",
-        "target": "3950",
-        "stop_loss": "3280",
-        "risk_level": "tinggi",
-        "reason": "Rebound di atas SMA20 dengan RSI 65.0, mendapatkan sentimen positif dari fokus pemerintah mengembangkan ekosistem kendaraan listrik.",
-        "catalyst": "Komitmen pemerintah mengebut infrastruktur dan bisnis EV.",
-        "price_at_fetch": 3620.0
-      },
-      {
-        "ticker": "SRTG",
-        "action": "BUY",
-        "entry_range": "1690 - 1715",
-        "target": "1830",
-        "stop_loss": "1615",
-        "risk_level": "sedang",
-        "reason": "Teknikal bertahan di atas SMA20 dengan RSI 66,2, mengindikasikan fase akumulasi swing menuju resisten atas.",
-        "catalyst": "Stabilitas portofolio investasi di tengah membaiknya IHSG.",
-        "price_at_fetch": 1715.0
+        "reason": "Volume perdagangan melampaui rata-rata 20 hari (1.07x) menunjukkan dukungan likuiditas untuk potensi pembalikan arah tren.",
+        "catalyst": "Ekspektasi positif pelaku industri keuangan terhadap kepastian politik dan investasi jangka panjang.",
+        "price_at_fetch": NaN
       }
     ]
   },
   "top_pick_of_the_day": {
-    "ticker": "HEAL",
+    "ticker": "BMRI",
     "profile": "day_trade",
-    "reason": "Saham HEAL menunjukkan kombinasi ideal untuk trading harian agresif: melonjak +11,16% dengan volume luar biasa mencapai 6,91 kali dari rata-rata harian 20 hari, menandakan akumulasi momentum besar.",
-    "price_at_fetch": 498.0
+    "reason": "BMRI menunjukkan kombinasi terbaik antara lonjakan volume transaksi (1.32x dari rata-rata 20 hari) dan dukungan katalis positif langsung dari pernyataan Presiden mengenai pertumbuhan pendapatan BUMN serta potensi masuknya investasi asing.",
+    "price_at_fetch": NaN
   },
   "disclaimer": "Ini adalah hasil analisis otomatis berbasis AI, BUKAN nasihat investasi resmi. Selalu lakukan riset mandiri (DYOR) dan pertimbangkan risiko sebelum bertransaksi. Saham berisiko tinggi bisa menyebabkan kerugian besar, termasuk kehilangan modal.",
   "market_index": {
@@ -109,203 +76,203 @@
   "all_prices": [
     {
       "ticker": "BBCA",
-      "last_close": 6025.0
+      "last_close": NaN
     },
     {
       "ticker": "BBRI",
-      "last_close": 3010.0
+      "last_close": NaN
     },
     {
       "ticker": "BMRI",
-      "last_close": 3900.0
+      "last_close": NaN
     },
     {
       "ticker": "BBNI",
-      "last_close": 3550.0
+      "last_close": NaN
     },
     {
       "ticker": "TLKM",
-      "last_close": 2110.0
+      "last_close": NaN
     },
     {
       "ticker": "ASII",
-      "last_close": 5675.0
+      "last_close": NaN
     },
     {
       "ticker": "UNVR",
-      "last_close": 1605.0
+      "last_close": NaN
     },
     {
       "ticker": "ICBP",
-      "last_close": 7275.0
+      "last_close": NaN
     },
     {
       "ticker": "INDF",
-      "last_close": 7600.0
+      "last_close": NaN
     },
     {
       "ticker": "KLBF",
-      "last_close": 780.0
+      "last_close": NaN
     },
     {
       "ticker": "ADRO",
-      "last_close": 2370.0
+      "last_close": NaN
     },
     {
       "ticker": "PTBA",
-      "last_close": 3080.0
+      "last_close": NaN
     },
     {
       "ticker": "ITMG",
-      "last_close": 25000.0
+      "last_close": NaN
     },
     {
       "ticker": "ANTM",
-      "last_close": 2740.0
+      "last_close": NaN
     },
     {
       "ticker": "INCO",
-      "last_close": 3620.0
+      "last_close": NaN
     },
     {
       "ticker": "MDKA",
-      "last_close": 1990.0
+      "last_close": NaN
     },
     {
       "ticker": "TINS",
-      "last_close": 3200.0
+      "last_close": NaN
     },
     {
       "ticker": "GOTO",
-      "last_close": 26.0
+      "last_close": NaN
     },
     {
       "ticker": "BUKA",
-      "last_close": 104.0
+      "last_close": NaN
     },
     {
       "ticker": "EMTK",
-      "last_close": 258.0
+      "last_close": NaN
     },
     {
       "ticker": "BRPT",
-      "last_close": 645.0
+      "last_close": NaN
     },
     {
       "ticker": "TPIA",
-      "last_close": 1225.0
+      "last_close": NaN
     },
     {
       "ticker": "AVIA",
-      "last_close": 334.0
+      "last_close": NaN
     },
     {
       "ticker": "AMRT",
-      "last_close": 1040.0
+      "last_close": NaN
     },
     {
       "ticker": "MAPI",
-      "last_close": 985.0
+      "last_close": NaN
     },
     {
       "ticker": "CPIN",
-      "last_close": 2280.0
+      "last_close": NaN
     },
     {
       "ticker": "JPFA",
-      "last_close": 1385.0
+      "last_close": NaN
     },
     {
       "ticker": "SMGR",
-      "last_close": 1540.0
+      "last_close": NaN
     },
     {
       "ticker": "INTP",
-      "last_close": 6200.0
+      "last_close": NaN
     },
     {
       "ticker": "PGAS",
-      "last_close": 1605.0
+      "last_close": NaN
     },
     {
       "ticker": "MEDC",
-      "last_close": 1240.0
+      "last_close": NaN
     },
     {
       "ticker": "ELSA",
-      "last_close": 615.0
+      "last_close": NaN
     },
     {
       "ticker": "PGEO",
-      "last_close": 855.0
+      "last_close": NaN
     },
     {
       "ticker": "BRIS",
-      "last_close": 1150.0
+      "last_close": NaN
     },
     {
       "ticker": "ARTO",
-      "last_close": 530.0
+      "last_close": NaN
     },
     {
       "ticker": "BBTN",
-      "last_close": 965.0
+      "last_close": NaN
     },
     {
       "ticker": "AKRA",
-      "last_close": 1250.0
+      "last_close": NaN
     },
     {
       "ticker": "UNTR",
-      "last_close": 25575.0
+      "last_close": NaN
     },
     {
       "ticker": "HRUM",
-      "last_close": 650.0
+      "last_close": NaN
     },
     {
       "ticker": "DEWA",
-      "last_close": 274.0
+      "last_close": NaN
     },
     {
       "ticker": "BUMI",
-      "last_close": 144.0
+      "last_close": NaN
     },
     {
       "ticker": "ACES",
-      "last_close": 354.0
+      "last_close": NaN
     },
     {
       "ticker": "ERAA",
-      "last_close": 500.0
+      "last_close": NaN
     },
     {
       "ticker": "SCMA",
-      "last_close": 136.0
+      "last_close": NaN
     },
     {
       "ticker": "MNCN",
-      "last_close": 80.0
+      "last_close": NaN
     },
     {
       "ticker": "CTRA",
-      "last_close": 458.0
+      "last_close": NaN
     },
     {
       "ticker": "EXCL",
-      "last_close": 1890.0
+      "last_close": NaN
     },
     {
       "ticker": "ISAT",
-      "last_close": 1425.0
+      "last_close": NaN
     },
     {
       "ticker": "TOWR",
-      "last_close": 368.0
+      "last_close": NaN
     },
     {
       "ticker": "MTEL",
-      "last_close": 244.0
+      "last_close": NaN
     },
     {
       "ticker": "WIKA",
@@ -317,47 +284,47 @@
     },
     {
       "ticker": "MYOR",
-      "last_close": 1530.0
+      "last_close": NaN
     },
     {
       "ticker": "ULTJ",
-      "last_close": 2000.0
+      "last_close": NaN
     },
     {
       "ticker": "MIKA",
-      "last_close": 1405.0
+      "last_close": NaN
     },
     {
       "ticker": "HEAL",
-      "last_close": 498.0
+      "last_close": NaN
     },
     {
       "ticker": "BFIN",
-      "last_close": 770.0
+      "last_close": NaN
     },
     {
       "ticker": "LPPF",
-      "last_close": 1650.0
+      "last_close": NaN
     },
     {
       "ticker": "SRTG",
-      "last_close": 1715.0
+      "last_close": NaN
     },
     {
       "ticker": "RAJA",
-      "last_close": 466.0
+      "last_close": NaN
     },
     {
       "ticker": "ESSA",
-      "last_close": 500.0
+      "last_close": NaN
     },
     {
       "ticker": "KAEF",
-      "last_close": 346.0
+      "last_close": NaN
     },
     {
       "ticker": "PANI",
-      "last_close": 2650.0
+      "last_close": NaN
     }
   ]
 }
