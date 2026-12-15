@@ -1,77 +1,20 @@
 {
-  "date": "2026-12-11",
-  "market_context_summary": "Pelantikan Andi Amran Sulaiman sebagai Wakil Presiden memberikan kepastian politik yang diharapkan menarik arus investasi asing ke Indonesia. Presiden Prabowo menegaskan peningkatan pendapatan BUMN hingga 300% serta lonjakan komitmen investasi, memberikan sentimen positif bagi perbankan BUMN. Namun, penurunan produksi batu bara nasional sebesar 50 juta ton menjadi penekan bagi sektor komoditas.",
+  "date": "2026-12-15",
+  "market_context_summary": "IHSG ditutup melemah 0,97% ke level 5.120 di tengah transaksi perdagangan yang lesu jelang akhir tahun. Tekanan makroekonomi membayang akibat pelemahan nilai tukar Rupiah hingga Rp18.400/USD, defisit APBN sebesar Rp464,7 triliun, serta proyeksi kenaikan BI Rate hingga 6,5%.",
   "profiles": {
-    "day_trade": [
-      {
-        "ticker": "BMRI",
-        "action": "BUY",
-        "entry_range": "Konfirmasi Breakout / Area Open Market",
-        "target": "Resistance Terdekat",
-        "stop_loss": "1.0x ATR14 dari harga Entry",
-        "risk_level": "tinggi",
-        "reason": "Volume perdagangan tinggi sebesar 1.32x dari rata-rata 20 hari mengindikasikan adanya lonjakan minat beli harian yang kuat.",
-        "catalyst": "Sentimen positif peningkatan pendapatan BUMN dan optimisme investasi pasca pelantikan Wapres.",
-        "price_at_fetch": NaN
-      },
-      {
-        "ticker": "UNVR",
-        "action": "BUY",
-        "entry_range": "Konfirmasi Breakout / Area Open Market",
-        "target": "Resistance Terdekat",
-        "stop_loss": "1.0x ATR14 dari harga Entry",
-        "risk_level": "tinggi",
-        "reason": "Terdapat lonjakan volume transaksi harian (1.32x rata-rata 20 hari) yang berpotensi memicu технический bounce singkat.",
-        "catalyst": "Spike volume transaksi harian di atas rata-rata.",
-        "price_at_fetch": NaN
-      },
-      {
-        "ticker": "BBRI",
-        "action": "BUY",
-        "entry_range": "Konfirmasi Breakout / Area Open Market",
-        "target": "Resistance Terdekat",
-        "stop_loss": "1.0x ATR14 dari harga Entry",
-        "risk_level": "sedang",
-        "reason": "Volume transaksi berada di atas rata-rata 20 hari (1.09x) didukung akumulasi pada saham perbankan BUMN.",
-        "catalyst": "Harapan stabilitas sektor keuangan dan apresiasi kinerja BUMN oleh pemerintah.",
-        "price_at_fetch": NaN
-      }
-    ],
-    "swing_trade": [
-      {
-        "ticker": "BMRI",
-        "action": "BUY",
-        "entry_range": "Area Konsolidasi / Konfirmasi Reversal SMA20",
-        "target": "Swing High Terdekat",
-        "stop_loss": "2.0x ATR14 dari harga Entry",
-        "risk_level": "sedang",
-        "reason": "Mencatat volume relatif paling tinggi di sektor perbankan (1.32x avg20) dengan katalis fundamental BUMN yang solid.",
-        "catalyst": "Pernyataan Presiden terkait kinerja positif Danantara dan kenaikan signifikan pendapatan BUMN.",
-        "price_at_fetch": NaN
-      },
-      {
-        "ticker": "BBNI",
-        "action": "BUY",
-        "entry_range": "Area Konsolidasi / Konfirmasi Reversal SMA20",
-        "target": "Swing High Terdekat",
-        "stop_loss": "2.0x ATR14 dari harga Entry",
-        "risk_level": "sedang",
-        "reason": "Volume perdagangan melampaui rata-rata 20 hari (1.07x) menunjukkan dukungan likuiditas untuk potensi pembalikan arah tren.",
-        "catalyst": "Ekspektasi positif pelaku industri keuangan terhadap kepastian politik dan investasi jangka panjang.",
-        "price_at_fetch": NaN
-      }
-    ]
+    "day_trade": [],
+    "swing_trade": []
   },
   "top_pick_of_the_day": {
-    "ticker": "BMRI",
-    "profile": "day_trade",
-    "reason": "BMRI menunjukkan kombinasi terbaik antara lonjakan volume transaksi (1.32x dari rata-rata 20 hari) dan dukungan katalis positif langsung dari pernyataan Presiden mengenai pertumbuhan pendapatan BUMN serta potensi masuknya investasi asing.",
-    "price_at_fetch": NaN
+    "ticker": "NONE",
+    "profile": "N/A",
+    "reason": "Data teknikal harga (last_close, sma5, sma20, rsi14, atr14) bernilai NaN/null, sehingga sesuai aturan tidak dapat mengarang angka entry/stop_loss. Perdagangan pasar secara umum juga dalam tren di bawah SMA20 dengan sentimen makro yang tertekan.",
+    "price_at_fetch": null
   },
   "disclaimer": "Ini adalah hasil analisis otomatis berbasis AI, BUKAN nasihat investasi resmi. Selalu lakukan riset mandiri (DYOR) dan pertimbangkan risiko sebelum bertransaksi. Saham berisiko tinggi bisa menyebabkan kerugian besar, termasuk kehilangan modal.",
   "market_index": {
-    "value": 5312.4,
-    "change_pct": 0.95
+    "value": 5170.5,
+    "change_pct": -0.46
   },
   "all_prices": [
     {
