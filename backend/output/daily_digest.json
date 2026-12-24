@@ -1,110 +1,99 @@
 {
-  "date": "2026-12-23",
-  "market_context_summary": "Pasar saham dan keuangan domestik dibayangi pelemahan Rupiah yang menyentuh Rp18.440/USD serta sorotan risiko pasar keuangan oleh Bank Dunia. Di sisi regulasi, OJK gencar menjatuhkan sanksi pada sejumlah sekuritas terkait dugaan manipulasi saham, sementara BEI memperpanjang aturan ARB hingga Juni 2027 untuk stabilitas perdagangan. Di sektor riil, komitmen pemerintah menuju B50 memerlukan pasokan tambahan CPO dan kesiapan energi domestik di tengah pengawasan ketat pasokan BBM Nataru.",
+  "date": "2026-12-24",
+  "market_context_summary": "Pasar dibayangi oleh volatilitas politik pasca keputusan mundurnya Wapres Gibran, namun mendapat sentimen positif dari penandatanganan 11 kontrak strategis PLN untuk infrastruktur ketenagalistrikan dan EBT. Secara teknikal, saham tertentu seperti ACES dan SRTG menunjukkan penguatan tren di atas SMA20 didukung akumulasi volume signifikan.",
   "profiles": {
     "day_trade": [
       {
         "ticker": "ACES",
         "action": "BUY",
-        "entry_range": "372 - 378",
-        "target": "390 - 398",
+        "entry_range": "374 - 378",
+        "target": "390",
         "stop_loss": "366",
         "risk_level": "sedang",
-        "reason": "Harga bergerak di atas SMA20 dengan lonjakan volume harian 1.79x rata-rata 20 hari dan RSI 65.5 yang mengindikasikan momentum bullish kuat.",
-        "catalyst": "Lonjakan volume transaksi dan kekuatan tren teknikal jangka pendek.",
+        "reason": "Tren menguat di atas SMA20 dengan lonjakan volume harian mencapai 1,79x rata-rata 20 hari serta RSI (65,5) yang menunjukkan momentum bullish kuat.",
+        "catalyst": "Akumulasi volume tinggi dan penguatan tren jangka pendek.",
         "price_at_fetch": 376.0
       },
       {
         "ticker": "ITMG",
         "action": "BUY",
-        "entry_range": "24800 - 24950",
-        "target": "25350 - 25500",
+        "entry_range": "24850 - 24950",
+        "target": "25400",
         "stop_loss": "24640",
         "risk_level": "tinggi",
-        "reason": "Volume perdagangan melonjak drastis hingga 2.65x dari rata-rata harian, menandakan adanya akumulasi volatil untuk peluang scalping/day trade.",
-        "catalyst": "Spike volume transaksi yang sangat tinggi dibanding rerata 20 hari.",
+        "reason": "Volume transaksi melonjak sangat tinggi hingga 2,65x rata-rata 20 hari, mengindikasikan aktivitas institusi/trader besar untuk perdagangan cepat.",
+        "catalyst": "Lonjakan volume transaksi yang signifikan.",
         "price_at_fetch": 24925.0
+      },
+      {
+        "ticker": "PGEO",
+        "action": "BUY",
+        "entry_range": "790 - 800",
+        "target": "830",
+        "stop_loss": "760",
+        "risk_level": "tinggi",
+        "reason": "Kondisi terbilang jenuh jual (RSI 24,3) dengan volume perdagangan mulai naik 1,43x dari rata-rata, berpotensi rebound teknikal cepat.",
+        "catalyst": "Penandatanganan kontrak strategis EBT oleh PLN dan teknikal oversold.",
+        "price_at_fetch": 795.0
       },
       {
         "ticker": "TOWR",
         "action": "BUY",
-        "entry_range": "358 - 364",
-        "target": "374 - 380",
+        "entry_range": "360 - 364",
+        "target": "376",
         "stop_loss": "349",
         "risk_level": "sedang",
-        "reason": "Harga mencatat kenaikan 1d & 5d didukung akumulasi volume 1.61x rata-rata, berpotensi melanjutkan momentum teknikal harian.",
-        "catalyst": "Kenaikan harga konsisten 5 hari terakhir dan akumulasi volume di atas rata-rata.",
+        "reason": "Penguatan harian +1,12% dengan volume melambung 1,61x dari rata-rata harian, memberi ruang untuk penguatan momentum harian.",
+        "catalyst": "Peningkatan volume pembeli di area support harian.",
         "price_at_fetch": 362.0
-      },
-      {
-        "ticker": "TINS",
-        "action": "BUY",
-        "entry_range": "2840 - 2880",
-        "target": "2960 - 3000",
-        "stop_loss": "2740",
-        "risk_level": "tinggi",
-        "reason": "Kenaikan 2.5% hari ini diikuti kondisi teknikal RSI 19.7 yang jenuh jual (extreme oversold), berpotensi teknikal bounce cepat.",
-        "catalyst": "Technical rebound dari area extreme oversold.",
-        "price_at_fetch": 2870.0
       }
     ],
     "swing_trade": [
       {
         "ticker": "SRTG",
         "action": "BUY",
-        "entry_range": "1740 - 1775",
-        "target": "1880 - 1930",
+        "entry_range": "1750 - 1775",
+        "target": "1880",
         "stop_loss": "1670",
         "risk_level": "sedang",
-        "reason": "Struktur tren sangat solid di atas SMA20 dengan kenaikan 20 hari +7.6% dan didukung volume di atas rata-rata (1.33x).",
-        "catalyst": "Tren naik menengah yang terkonfirmasi (above SMA20) serta kenaikan performa bulanan.",
+        "reason": "Posisi harga solid di atas SMA20 dengan tren 20 hari naik (+7,6%) dan volume pendukung 1,33x di atas rata-rata.",
+        "catalyst": "Struktur uptrend yang sehat dan penguatan harga 5 hari terakhir.",
         "price_at_fetch": 1770.0
       },
       {
         "ticker": "ACES",
         "action": "BUY",
         "entry_range": "370 - 376",
-        "target": "405 - 415",
+        "target": "400",
         "stop_loss": "359",
         "risk_level": "sedang",
-        "reason": "Berada dalam tren uptrend di atas SMA20, konsolidasi sehat dengan penguatan 20 hari +5.03% dan dukungan volume kuat.",
-        "catalyst": "Tren bullish jangka menengah yang terjaga di atas pergerakan SMA20.",
+        "reason": "Satu-satunya saham ritel dalam daftar dengan posisi di atas SMA20 dan konsistensi kenaikan dalam rentang 5 hari (+2,73%) dan 20 hari (+5,03%).",
+        "catalyst": "Kinerja tren teknikal jangka menengah yang konsisten melaju positif.",
         "price_at_fetch": 376.0
       },
       {
         "ticker": "PGEO",
         "action": "BUY",
         "entry_range": "785 - 800",
-        "target": "840 - 860",
+        "target": "850",
         "stop_loss": "739",
         "risk_level": "tinggi",
-        "reason": "Tergolong sangat oversold (RSI 24.3) dengan pembalikan arah 1d +1.27% serta pendongkrak volume 1.43x menuju resisten SMA20 di level 842.",
-        "catalyst": "Potensi swing reversal menuju mean reversion SMA20 pasca jenuh jual.",
+        "reason": "RSI berada di zona deeply oversold (24,3), memberikan rasio risk-to-reward swing yang sangat menarik untuk pembalikan arah.",
+        "catalyst": "Berita penandatanganan 11 kontrak infrastruktur/EBT PLN.",
         "price_at_fetch": 795.0
-      },
-      {
-        "ticker": "BRPT",
-        "action": "BUY",
-        "entry_range": "645 - 665",
-        "target": "720 - 740",
-        "stop_loss": "578",
-        "risk_level": "tinggi",
-        "reason": "Mengalami koreksi sehat setelah penguatan 5 hari (+10.83%). Koreksi mendekati area support SMA5 (644) membuka ruang entry swing.",
-        "catalyst": "Retracement ke area support pasca rally kuat 5 hari terakhir.",
-        "price_at_fetch": 665.0
       }
     ]
   },
   "top_pick_of_the_day": {
     "ticker": "ACES",
     "profile": "day_trade",
-    "reason": "ACES menunjukkan sinyal teknikal terkuat di antara seluruh saham terpilih, bergerak konisten di atas SMA20 dengan konfirmasi volume tinggi (1.79x) dan RSI di area bullish (65.5).",
+    "reason": "ACES menampilkan kombinasi ideal untuk trader agresif: tren berada di atas SMA20, volume harian melonjak 1,79x, dan RSI (65,5) berada di zona ekspansi momentum yang kuat.",
     "price_at_fetch": 376.0
   },
   "disclaimer": "Ini adalah hasil analisis otomatis berbasis AI, BUKAN nasihat investasi resmi. Selalu lakukan riset mandiri (DYOR) dan pertimbangkan risiko sebelum bertransaksi. Saham berisiko tinggi bisa menyebabkan kerugian besar, termasuk kehilangan modal.",
   "market_index": {
     "value": 5189.2,
-    "change_pct": -0.05
+    "change_pct": 0.05
   },
   "all_prices": [
     {
