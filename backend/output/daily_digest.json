@@ -1,82 +1,115 @@
 {
   "date": "2026-12-31",
-  "market_context_summary": "Pasar saham dan nilai tukar Rupiah mengakhiri tahun 2026 di zona positif didukung oleh lonjakan konsumsi rumah tangga sebesar 5,21% dan komitmen Bank Indonesia menjaga stabilitas nilai tukar serta menarik dana asing. Kebijakan pemerintah mereorganisasi pengelolaan dana sawit di bawah Kemenko Pangan memberikan katalis sektoral tambahan di tengah dinamika geopolitik global.",
+  "market_context_summary": "Pasar saham domestik berada dalam tekanan eksternal dari penguatan Dolar AS dan isu geopolitik global, namun didukung lonjakan pertumbuhan investor ritel. Saham berbasis penguatan momentum teknikal dan rebound dari kondisi oversold menjadi fokus utama trader agresif.",
   "profiles": {
     "day_trade": [
       {
         "ticker": "TPIA",
         "action": "BUY",
-        "entry_range": "1340 - 1360",
-        "target": "1450 - 1490",
+        "entry_range": "1330 - 1360",
+        "target": "1450",
         "stop_loss": "1265",
         "risk_level": "tinggi",
-        "reason": "Breakout kuat di atas SMA20 dengan kenaikan harga +11.52% didukung lonjakan volume signifikan sebesar 2.92x rata-rata 20 hari.",
-        "catalyst": "Spike volume harian dan momentum teknikal murni.",
+        "reason": "Lonjakan harga signifikan (+11.52%) menembus SMA20 didukung lonjakan volume 2.92x rata-rata 20 hari.",
+        "catalyst": "Momentum akumulasi volume besar dan tren perbaikan teknikal (above SMA20).",
         "price_at_fetch": 1355.0
       },
       {
         "ticker": "MIKA",
         "action": "BUY",
-        "entry_range": "1450 - 1465",
-        "target": "1520 - 1550",
+        "entry_range": "1445 - 1465",
+        "target": "1520",
         "stop_loss": "1410",
         "risk_level": "sedang",
-        "reason": "Melanjutkan tren naik harian di atas SMA20 (+3.18%) dengan volume transaksi mencapai 2.3x rerata harian dan RSI 55.9 yang masih ideal.",
-        "catalyst": "Momentum volume beli tinggi pada saham sektor kesehatan.",
+        "reason": "Konfirmasi tren bullish harian (+3.18%) melampaui SMA20 dengan kenaikan volume 2.3x dari rata-rata.",
+        "catalyst": "Sektor kesehatan defensif menjadi pilihan perlindungan momentum di tengah risiko inflasi.",
         "price_at_fetch": 1460.0
       },
       {
         "ticker": "AKRA",
         "action": "BUY",
-        "entry_range": "1250 - 1265",
-        "target": "1310 - 1330",
-        "stop_loss": "1215",
+        "entry_range": "1245 - 1265",
+        "target": "1310",
+        "stop_loss": "1210",
         "risk_level": "sedang",
-        "reason": "Tergolong tren naik konsisten di atas SMA20 (+5.44% dalam 5 hari) dengan peningkatan volume 1.52x dari rata-ratanya.",
-        "catalyst": "Kenaikan volume akumulasi dan stabilitas sektor distribusi energi.",
+        "reason": "Harga bergerak di atas SMA20 dengan kenaikan volume 1.52x dan konsisten menguat dalam 5 hari (+5.44%).",
+        "catalyst": "Stabilitas perdagangan energi & distribusi di tengah potensi kenaikan harga komoditas global.",
         "price_at_fetch": 1260.0
+      },
+      {
+        "ticker": "MTEL",
+        "action": "BUY",
+        "entry_range": "222 - 228",
+        "target": "238",
+        "stop_loss": "212",
+        "risk_level": "tinggi",
+        "reason": "Rebound cepat (+4.63%) dari area oversold dengan volume yang melampaui rata-rata harian.",
+        "catalyst": "Peluang technical rebound dari penurunan tajam 20 hari terakhir.",
+        "price_at_fetch": 226.0
+      },
+      {
+        "ticker": "BUMI",
+        "action": "BUY",
+        "entry_range": "118 - 121",
+        "target": "128",
+        "stop_loss": "111",
+        "risk_level": "tinggi",
+        "reason": "Technical rebound dari kondisi ekstrim oversold (RSI 24.5) dengan penguatan harian +3.45%.",
+        "catalyst": "Peluang pembalikan arah jangka sangat pendek bagi momentum scalper.",
+        "price_at_fetch": 120.0
       }
     ],
     "swing_trade": [
       {
+        "ticker": "TPIA",
+        "action": "BUY",
+        "entry_range": "1320 - 1355",
+        "target": "1550",
+        "stop_loss": "1205",
+        "risk_level": "tinggi",
+        "reason": "Struktur tren beralih menjadi di atas SMA20 dengan dorongan volume masif, menandakan awal fase uptrend baru.",
+        "catalyst": "Akumulasi institusional dan momentum kenaikan jangka menengah.",
+        "price_at_fetch": 1355.0
+      },
+      {
         "ticker": "BMRI",
         "action": "BUY",
-        "entry_range": "4000 - 4040",
-        "target": "4250 - 4350",
-        "stop_loss": "3875",
+        "entry_range": "4000 - 4050",
+        "target": "4250",
+        "stop_loss": "3870",
         "risk_level": "sedang",
-        "reason": "Saham perbankan jumbo yang berhasil kembali di atas SMA20 dengan dukungan volume beli 1.43x dan tren akumulasi 5 hari positif (+2.28%).",
-        "catalyst": "Pertumbuhan konsumsi rumah tangga RI yang tinggi dan prioritas BI untuk stabilitas Rupiah & inflow dana asing.",
+        "reason": "Bertahan kuat di atas SMA20 dan SMA5 dengan RSI 56.5 yang menyehatkan serta volume akumulasi stabil.",
+        "catalyst": "Ketahanan fundamental perbankan besar domestik di tengah pengetatan regulasi pasar.",
         "price_at_fetch": 4040.0
+      },
+      {
+        "ticker": "MIKA",
+        "action": "BUY",
+        "entry_range": "1430 - 1460",
+        "target": "1560",
+        "stop_loss": "1380",
+        "risk_level": "sedang",
+        "reason": "Struktur chart membentuk pola pembalikan arah ke atas SMA20 setelah koreksi 20 hari.",
+        "catalyst": "Daya tahan sektor konsumen/kesehatan terhadap risiko inflasi pasar 2026-2027.",
+        "price_at_fetch": 1460.0
       },
       {
         "ticker": "AKRA",
         "action": "BUY",
-        "entry_range": "1240 - 1265",
-        "target": "1350 - 1380",
+        "entry_range": "1235 - 1260",
+        "target": "1350",
         "stop_loss": "1180",
         "risk_level": "sedang",
-        "reason": "Memiliki struktur tren naik menengah di atas SMA20 dengan konsistensi kenaikan weekly (+5.44%) dan indikator RSI 53.7 yang mendukung keberlanjutan tren.",
-        "catalyst": "Sentimen positif stabilitas rupiah dan aktivitas logistik energi.",
+        "reason": "Trend jangka pendek-menengah sudah berada di atas SMA20 dengan penguatan 5 hari berturut-turut.",
+        "catalyst": "Sentimen kenaikan harga pangan dan minyak global yang menguntungkan jaringan distribusi energi.",
         "price_at_fetch": 1260.0
-      },
-      {
-        "ticker": "TPIA",
-        "action": "BUY",
-        "entry_range": "1320 - 1360",
-        "target": "1550 - 1600",
-        "stop_loss": "1205",
-        "risk_level": "tinggi",
-        "reason": "Terjadi pembalikan arah tren teknikal yang sangat kuat di atas SMA20 disertai akumulasi volume raksasa.",
-        "catalyst": "Momentum pembalikan tren dan ekspansi volume beli agresif.",
-        "price_at_fetch": 1355.0
       }
     ]
   },
   "top_pick_of_the_day": {
     "ticker": "TPIA",
     "profile": "day_trade",
-    "reason": "Menampilkan lonjakan volume akumulasi ekstrem hingga 2.92x rata-rata harian dengan kenaikan harga +11.52% yang menembus garis resistensi SMA20 secara meyakinkan.",
+    "reason": "TPIA mencatatkan lonjakan harga masif +11.52% dengan dukungan volume hampir 3x lipat rata-rata 20 hari, menembus resistance SMA20 secara meyakinkan sehingga memberikan momentum swing dan day trade dengan tingkat keyakinan paling tinggi.",
     "price_at_fetch": 1355.0
   },
   "disclaimer": "Ini adalah hasil analisis otomatis berbasis AI, BUKAN nasihat investasi resmi. Selalu lakukan riset mandiri (DYOR) dan pertimbangkan risiko sebelum bertransaksi. Saham berisiko tinggi bisa menyebabkan kerugian besar, termasuk kehilangan modal.",
