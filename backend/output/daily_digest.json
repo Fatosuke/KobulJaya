@@ -1,96 +1,74 @@
 {
-  "date": "2026-12-30",
-  "market_context_summary": "IHSG ditutup menguat +0,60% ke level 5.151,49 di akhir tahun 2026 disokong lonjakan partisipasi investor ritel hingga 35,9 juta. Di sisi lain, pengetatan regulasi pertambangan (PMK 95/2026) dan penindakan kasus manipulasi pasar oleh OJK/Bareskrim menjadi sentimen kehati-hatian pada emiten komoditas dan saham spekulatif.",
+  "date": "2026-12-31",
+  "market_context_summary": "Pasar saham dan nilai tukar Rupiah mengakhiri tahun 2026 di zona positif didukung oleh lonjakan konsumsi rumah tangga sebesar 5,21% dan komitmen Bank Indonesia menjaga stabilitas nilai tukar serta menarik dana asing. Kebijakan pemerintah mereorganisasi pengelolaan dana sawit di bawah Kemenko Pangan memberikan katalis sektoral tambahan di tengah dinamika geopolitik global.",
   "profiles": {
     "day_trade": [
       {
         "ticker": "TPIA",
         "action": "BUY",
         "entry_range": "1340 - 1360",
-        "target": "1470",
+        "target": "1450 - 1490",
         "stop_loss": "1265",
         "risk_level": "tinggi",
-        "reason": "Lonjakan harga +11,52% disertai akumulasi volume masif mencapai 2,92x rata-rata 20 hari. Posisi tren di atas SMA20 menunjukkan breakout momentum kuat.",
-        "catalyst": "Volume breakout & momentum beli agresif di penutupan perdagangan.",
+        "reason": "Breakout kuat di atas SMA20 dengan kenaikan harga +11.52% didukung lonjakan volume signifikan sebesar 2.92x rata-rata 20 hari.",
+        "catalyst": "Spike volume harian dan momentum teknikal murni.",
         "price_at_fetch": 1355.0
       },
       {
         "ticker": "MIKA",
         "action": "BUY",
-        "entry_range": "1445 - 1465",
-        "target": "1530",
+        "entry_range": "1450 - 1465",
+        "target": "1520 - 1550",
         "stop_loss": "1410",
         "risk_level": "sedang",
-        "reason": "Menguat +3,18% dengan kenaikan volume 2,3x rerata. Indikator RSI 55,9 dan tren berada di atas SMA20 mengindikasikan kelanjutan tren naik harian.",
-        "catalyst": "Rotasi sektor defensif/kesehatan akhir tahun.",
+        "reason": "Melanjutkan tren naik harian di atas SMA20 (+3.18%) dengan volume transaksi mencapai 2.3x rerata harian dan RSI 55.9 yang masih ideal.",
+        "catalyst": "Momentum volume beli tinggi pada saham sektor kesehatan.",
         "price_at_fetch": 1460.0
       },
       {
         "ticker": "AKRA",
         "action": "BUY",
-        "entry_range": "1245 - 1265",
-        "target": "1325",
-        "stop_loss": "1210",
+        "entry_range": "1250 - 1265",
+        "target": "1310 - 1330",
+        "stop_loss": "1215",
         "risk_level": "sedang",
-        "reason": "Tren teknikal solid di atas SMA20 dengan kenaikan 5 hari sebesar +5,44% dan pendukung volume 1,52x.",
-        "catalyst": "Aktivitas distribusi logistik & BBM yang stabil.",
+        "reason": "Tergolong tren naik konsisten di atas SMA20 (+5.44% dalam 5 hari) dengan peningkatan volume 1.52x dari rata-ratanya.",
+        "catalyst": "Kenaikan volume akumulasi dan stabilitas sektor distribusi energi.",
         "price_at_fetch": 1260.0
-      },
-      {
-        "ticker": "BMRI",
-        "action": "BUY",
-        "entry_range": "4000 - 4040",
-        "target": "4160",
-        "stop_loss": "3940",
-        "risk_level": "sedang",
-        "reason": "Penguatan konsisten di atas SMA20 dengan peningkatan volume 1,43x. RSI 56,5 menandakan momentum beli yang terkontrol.",
-        "catalyst": "Program apresiasi nasabah dan penguatan fundamental perbankan besar.",
-        "price_at_fetch": 4040.0
       }
     ],
     "swing_trade": [
       {
         "ticker": "BMRI",
         "action": "BUY",
-        "entry_range": "3980 - 4040",
-        "target": "4250",
+        "entry_range": "4000 - 4040",
+        "target": "4250 - 4350",
         "stop_loss": "3875",
         "risk_level": "sedang",
-        "reason": "Struktur tren jangka menengah positif (di atas SMA20) dan RSI 56,5 dalam zona aman. Penopang utama IHSG saat pembukaan bursa awal tahun.",
-        "catalyst": "Pertumbuhan investor ritel domestik & penguatan likuiditas perbankan.",
+        "reason": "Saham perbankan jumbo yang berhasil kembali di atas SMA20 dengan dukungan volume beli 1.43x dan tren akumulasi 5 hari positif (+2.28%).",
+        "catalyst": "Pertumbuhan konsumsi rumah tangga RI yang tinggi dan prioritas BI untuk stabilitas Rupiah & inflow dana asing.",
         "price_at_fetch": 4040.0
       },
       {
         "ticker": "AKRA",
         "action": "BUY",
-        "entry_range": "1230 - 1260",
-        "target": "1360",
+        "entry_range": "1240 - 1265",
+        "target": "1350 - 1380",
         "stop_loss": "1180",
         "risk_level": "sedang",
-        "reason": "Kinerja 5 hari (+5,44%) menunjukkan pemulihan tren di atas SMA20. Penutupan harga di atas SMA5 memperkuat konsolidasi positif.",
-        "catalyst": "Ketahanan sektor energi & logistik domestik.",
+        "reason": "Memiliki struktur tren naik menengah di atas SMA20 dengan konsistensi kenaikan weekly (+5.44%) dan indikator RSI 53.7 yang mendukung keberlanjutan tren.",
+        "catalyst": "Sentimen positif stabilitas rupiah dan aktivitas logistik energi.",
         "price_at_fetch": 1260.0
-      },
-      {
-        "ticker": "MIKA",
-        "action": "BUY",
-        "entry_range": "1430 - 1460",
-        "target": "1580",
-        "stop_loss": "1380",
-        "risk_level": "sedang",
-        "reason": "Rebound dari area oversold bulanan, kini berada di atas SMA20 dengan gain 5 hari +6,18%. Target swing berada di area resistance sebelumnya.",
-        "catalyst": "Arus modal masuk ke sektor kesehatan defensif.",
-        "price_at_fetch": 1460.0
       },
       {
         "ticker": "TPIA",
         "action": "BUY",
-        "entry_range": "1310 - 1355",
-        "target": "1550",
+        "entry_range": "1320 - 1360",
+        "target": "1550 - 1600",
         "stop_loss": "1205",
         "risk_level": "tinggi",
-        "reason": "Breakout signifikan dari konsolidasi 20 hari. Meskipun volatil, daya dorong volume tinggi membuka peluang pengujian resisten atas.",
-        "catalyst": "Akumulasi volume masif investor institusi/lokal.",
+        "reason": "Terjadi pembalikan arah tren teknikal yang sangat kuat di atas SMA20 disertai akumulasi volume raksasa.",
+        "catalyst": "Momentum pembalikan tren dan ekspansi volume beli agresif.",
         "price_at_fetch": 1355.0
       }
     ]
@@ -98,7 +76,7 @@
   "top_pick_of_the_day": {
     "ticker": "TPIA",
     "profile": "day_trade",
-    "reason": "TPIA mencatatkan lonjakan harga terbesar (+11,52%) dipicu oleh peningkatan volume perdagangan ekstrem (2,92x rata-rata 20 hari) dan keberhasilan menembus level SMA20, memberikan setup momentum day-trade paling prospektif untuk trader agresif.",
+    "reason": "Menampilkan lonjakan volume akumulasi ekstrem hingga 2.92x rata-rata harian dengan kenaikan harga +11.52% yang menembus garis resistensi SMA20 secara meyakinkan.",
     "price_at_fetch": 1355.0
   },
   "disclaimer": "Ini adalah hasil analisis otomatis berbasis AI, BUKAN nasihat investasi resmi. Selalu lakukan riset mandiri (DYOR) dan pertimbangkan risiko sebelum bertransaksi. Saham berisiko tinggi bisa menyebabkan kerugian besar, termasuk kehilangan modal.",
