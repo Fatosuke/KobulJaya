@@ -1,104 +1,104 @@
 {
   "date": "2027-01-01",
-  "market_context_summary": "Pasar menghadapi tantangan inflasi dan dinamika APBN di awal tahun 2027, namun kebijakan ekspor komoditas satu pintu (NADI) memberikan katalis positif bagi sektor energi dan batu bara. Sektor perbankan besar tetap berpeluang menjadi penopang IHSG di tengah pembenahan tata kelola industri keuangan oleh OJK.",
+  "market_context_summary": "Pasar saham menghadapi tantangan makroekonomi dan ketidakpastian Rupiah memasuki tahun 2027. Sentimen ketatnya regulasi penerimaan negara 60% untuk sektor tambang membayangi saham komoditas, sehingga fokus beralih pada perbankan konservatif serta saham-saham spesifik dengan breakout volume tajam.",
   "profiles": {
     "day_trade": [
       {
         "ticker": "TPIA",
         "action": "BUY",
-        "entry_range": "1340 - 1360",
-        "target": "1450",
-        "stop_loss": "1265",
+        "entry_range": "1330 - 1355",
+        "target": "1440",
+        "stop_loss": "1280",
         "risk_level": "tinggi",
-        "reason": "Lonjakan harga drastis +11.52% disertai akumulasi volume ekstrem (2.92x dari rata-rata 20 hari) mengindikasikan lonjakan momentum harian yang sangat kuat.",
-        "catalyst": "Breakout harga di atas SMA20 dengan dorongan volume transaksi yang signifikan.",
+        "reason": "Lonjakan volume masif sebesar 2.92x dari rata-rata 20 hari diikuti lonjakan harga +11.52% menembus di atas SMA20.",
+        "catalyst": "Momentum breakout teknikal yang kuat dan lonjakan partisipasi pasar.",
         "price_at_fetch": 1355.0
       },
       {
         "ticker": "MIKA",
         "action": "BUY",
-        "entry_range": "1440 - 1465",
-        "target": "1530",
-        "stop_loss": "1410",
+        "entry_range": "1440 - 1460",
+        "target": "1510",
+        "stop_loss": "1415",
         "risk_level": "sedang",
-        "reason": "Menguat +3.18% menembus ke atas SMA20 didukung oleh kenaikan volume transaksi sebesar 2.3x dari rata-rata 20 hari.",
-        "catalyst": "Peningkatan volume beli harian yang signifikan membawa pergerakan teknikal ke posisi bullish jangka pendek.",
+        "reason": "Pergerakan harga menguat di atas SMA20 dengan dorongan volume 2.3x dari rata-rata harian.",
+        "catalyst": "Rotasi ke sektor kesehatan dan penguatan momentum harian.",
         "price_at_fetch": 1460.0
       },
       {
-        "ticker": "AKRA",
+        "ticker": "SCMA",
         "action": "BUY",
-        "entry_range": "1245 - 1265",
-        "target": "1310",
-        "stop_loss": "1215",
-        "risk_level": "sedang",
-        "reason": "Tren penguatan terjaga di atas SMA20 (+1.61% harian) dengan volume perdagangan 1.52x di atas rata-rata.",
-        "catalyst": "Momentum penguatan konsisten 5 hari (+5.44%) di atas indikator SMA5 dan SMA20.",
-        "price_at_fetch": 1260.0
+        "entry_range": "127 - 129",
+        "target": "135",
+        "stop_loss": "123",
+        "risk_level": "tinggi",
+        "reason": "Indikator RSI (30.0) menyentuh batas oversold dengan volume akumulasi 1.48x yang menandakan potensi technical rebound.",
+        "catalyst": "Peluang technical rebound dari kondisi jenuh jual.",
+        "price_at_fetch": 129.0
       },
       {
-        "ticker": "BUMI",
+        "ticker": "KAEF",
         "action": "BUY",
-        "entry_range": "118 - 121",
-        "target": "127",
-        "stop_loss": "111",
+        "entry_range": "322 - 326",
+        "target": "340",
+        "stop_loss": "314",
         "risk_level": "tinggi",
-        "reason": "Spekulasi Rebound pasca kondisi jenuh jual ekstrem (RSI 24.5) dengan kenaikan harian +3.45%.",
-        "catalyst": "Sentimen positif berlakunya portal ekspor batu bara satu pintu (NADI) yang mendorong minat spekulatif saham komoditas.",
-        "price_at_fetch": 120.0
+        "reason": "Adanya peningkatan volume 1.69x di dekat level oversold (RSI 31.0) memicu peluang dorongan harga jangka pendek.",
+        "catalyst": "Spekulasi akumulasi singkat pada saham defensif kesehatan.",
+        "price_at_fetch": 326.0
       }
     ],
     "swing_trade": [
       {
         "ticker": "BMRI",
         "action": "BUY",
-        "entry_range": "4000 - 4050",
-        "target": "4250",
+        "entry_range": "3980 - 4040",
+        "target": "4200",
         "stop_loss": "3870",
         "risk_level": "sedang",
-        "reason": "Struktur tren bergerak stabil di atas SMA20 dan SMA5 dengan indikator RSI sehat di level 56.5.",
-        "catalyst": "Ketahanan fundamental perbankan kualifikasi tinggi di tengah tantangan perekonomian awal tahun 2027.",
+        "reason": "Tren bertahan solid di atas SMA20 dengan peningkatan volume 1.43x di tengah tren makro yang penuh tantangan.",
+        "catalyst": "Daya tarik saham perbankan kapitalisasi besar sebagai penopang IHSG.",
         "price_at_fetch": 4040.0
-      },
-      {
-        "ticker": "TPIA",
-        "action": "BUY",
-        "entry_range": "1320 - 1360",
-        "target": "1520",
-        "stop_loss": "1205",
-        "risk_level": "tinggi",
-        "reason": "Kenaikan tajam memotong garis SMA20 mengonfirmasi potensi pembalikan arah tren (trend reversal) jangka menengah.",
-        "catalyst": "Volume transaksi masif (2.92x) menandakan masuknya akumulasi dana besar secara berkelanjutan.",
-        "price_at_fetch": 1355.0
       },
       {
         "ticker": "AKRA",
         "action": "BUY",
-        "entry_range": "1230 - 1265",
-        "target": "1350",
+        "entry_range": "1240 - 1260",
+        "target": "1330",
         "stop_loss": "1180",
         "risk_level": "sedang",
-        "reason": "Berhasil bertahan di atas garis pergerakan rata-rata SMA20 dengan grafik penguatan mingguan yang solid (+5.44%).",
-        "catalyst": "Kesiapan sektor distribusi logistik dan komoditas dalam mendukung kelancaran rantai pasok energi nasional.",
+        "reason": "Harga bergerak secara konsisten di atas SMA20 (5d +5.44%) didukung volume transaksi di atas rata-rata.",
+        "catalyst": "Kebutuhan rantai pasok energi dan logistik domestik yang stabil.",
         "price_at_fetch": 1260.0
       },
       {
-        "ticker": "ITMG",
+        "ticker": "TPIA",
         "action": "BUY",
-        "entry_range": "24400 - 24700",
-        "target": "25800",
-        "stop_loss": "24075",
+        "entry_range": "1310 - 1355",
+        "target": "1500",
+        "stop_loss": "1220",
+        "risk_level": "tinggi",
+        "reason": "Terjadi awal perubahan arah tren dari pembalikan harga (reversal) menembus SMA20 dengan akumulasi volume sangat tebal.",
+        "catalyst": "Pembalikan tren teknikal jangka menengah.",
+        "price_at_fetch": 1355.0
+      },
+      {
+        "ticker": "MIKA",
+        "action": "BUY",
+        "entry_range": "1430 - 1460",
+        "target": "1560",
+        "stop_loss": "1380",
         "risk_level": "sedang",
-        "reason": "Harga berpotensi memantul dari area konsolidasi didukung penguatan harian +1.86%.",
-        "catalyst": "Resminya sistem ekspor batu bara NADI oleh DSI memberikan efisiensi dan transparansi bagi emiten eksportir batu bara.",
-        "price_at_fetch": 24675.0
+        "reason": "Struktur tren berada di atas SMA20 dan RSI 55.9 memberikan ruang penguatan lebih lanjut tanpa risiko jenuh beli.",
+        "catalyst": "Defensif di tengah isu kebijakan baru ekspor dan royalti tambang.",
+        "price_at_fetch": 1460.0
       }
     ]
   },
   "top_pick_of_the_day": {
     "ticker": "TPIA",
     "profile": "day_trade",
-    "reason": "Menampilkan momentum lonjakan harga sangat masif (+11.52%) yang dikonfirmasi oleh lonjakan volume perdagangan hingga 2.92 kali lipat dari rata-rata 20 hari, menjadikannya pilihan utama berpotensi profit tinggi untuk profil agresif.",
+    "reason": "TPIA menunjukkan momentum pergerakan paling eksplosif dengan lonjakan volume 2.92x di atas rata-rata 20 hari serta kenaikan tajam +11.52% yang memotong ke atas SMA20, menjadikannya pilihan utama untuk trading agresif memanfaatkan momentum.",
     "price_at_fetch": 1355.0
   },
   "disclaimer": "Ini adalah hasil analisis otomatis berbasis AI, BUKAN nasihat investasi resmi. Selalu lakukan riset mandiri (DYOR) dan pertimbangkan risiko sebelum bertransaksi. Saham berisiko tinggi bisa menyebabkan kerugian besar, termasuk kehilangan modal.",
